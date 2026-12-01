@@ -1,0 +1,47 @@
+:root {
+  --paper: #f3ecdc; --card: #fbf7ec; --ink: #2b2a26; --dim: #6b6457;
+  --red: #b8341f; --blue: #2d56a3; --grid: rgba(43, 42, 38, 0.07); --tape: #ebcb6b;
+}
+* { box-sizing: border-box; }
+html { background: var(--paper); }
+body {
+  margin: 0; color: var(--ink);
+  font: 17px/1.62 "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  background-color: var(--paper);
+  background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 24px 24px;
+  -webkit-text-size-adjust: 100%;
+}
+.wrap { max-width: 780px; margin: 0 auto; padding: 0 16px; }
+.top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; padding-top: 18px; padding-bottom: 6px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; font-size: 15px; margin-right: auto; }
+.links, .langs { display: flex; gap: 6px 14px; flex-wrap: wrap; font-size: 15px; }
+.langs { border-left: 1px solid rgba(43, 42, 38, 0.25); padding-left: 14px; }
+a { color: var(--blue); text-underline-offset: 2px; overflow-wrap: anywhere; }
+a[aria-current="page"] { color: var(--red); font-weight: 700; text-decoration: none; }
+.card {
+  background: var(--card); border: 1.5px solid var(--ink); border-radius: 10px;
+  box-shadow: 4px 4px 0 var(--ink); padding: 20px 22px 8px; margin: 16px 0 22px; position: relative;
+}
+.card::before {
+  content: ""; position: absolute; top: -11px; left: 26px; width: 92px; height: 22px;
+  background: var(--tape); opacity: 0.85; transform: rotate(-4deg);
+}
+h1 { font-size: 1.9rem; line-height: 1.2; margin: 6px 0 12px; }
+h2 { font-size: 1.25rem; margin: 26px 0 8px; padding-bottom: 4px; border-bottom: 1px dashed rgba(43, 42, 38, 0.35); }
+h3 { font-size: 1.05rem; margin: 18px 0 6px; color: var(--red); }
+p, ul { margin: 8px 0 12px; }
+ul { padding-left: 22px; }
+li { margin: 4px 0; }
+strong { font-weight: 700; }
+code { font-family: ui-monospace, Consolas, monospace; font-size: 0.9em; }
+.lead { font-size: 1.1rem; color: var(--blue); font-style: italic; }
+.stamps { display: flex; gap: 10px; margin: 4px 0 10px; }
+.foot { color: var(--dim); font-size: 14px; padding-bottom: 28px; }
+.foot a { color: var(--dim); }
+@media (max-width: 480px) {
+  body { font-size: 16px; }
+  .card { padding: 18px 16px 6px; box-shadow: 3px 3px 0 var(--ink); }
+  h1 { font-size: 1.6rem; }
+  .langs { border-left: 0; padding-left: 0; }
+}

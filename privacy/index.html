@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Fraktonlar</title>
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="alternate" hreflang="en" href="en.html">
+<link rel="alternate" hreflang="tr" href="tr.html">
+<script>
+(function () {
+  var want = navigator.languages || [navigator.language || "en"];
+  for (var i = 0; i < want.length; i++) {
+    if (String(want[i]).toLowerCase().indexOf("tr") === 0) { location.replace("tr.html" + location.hash); return; }
+  }
+  location.replace("en.html" + location.hash);
+})();
+</script>
+</head>
+<body>
+<main class="wrap"><article class="card"><p><a href="en.html">English</a> · <a href="tr.html" lang="tr">Türkçe</a></p></article></main>
+</body>
+</html>
